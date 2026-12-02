@@ -8,8 +8,8 @@
   "Hero": {
     "title": "브누아 아베",
     "subtitle": "시니어 풀스택 개발자 & 테크 리드 – React · Next.js · NestJS · AI",
-    "badge": "즉시 가능",
-    "tagline": "파리 / 일드프랑스 – 즉시 원격 가능 · 2026년 12월 8일부터 하이브리드",
+    "badge": "화상 미팅 즉시 가능",
+    "tagline": "파리 / 일드프랑스 – 화상 미팅 즉시 가능 · 2026년 12월 15일부터 상주 / 하이브리드 미션",
     "cta1": "프로젝트 보기",
     "cta2": "견적 요청",
     "studio": "HBLABSTUDIO 웹 스튜디오"
@@ -181,7 +181,7 @@
   },
   "Metadata": {
     "title": "Benoît Havet – 시니어 풀스택 개발자 & 테크 리드 React / Next.js / NestJS / AI – 파리 | HBLABSTUDIO",
-    "description": "프리랜서 시니어 풀스택 개발자 & 테크 리드, 7년 경력: React, Next.js(App Router, Server Components), TypeScript, NestJS, PostgreSQL, CI/CD, AI(LLM, RAG, 에이전트, MCP). 파리 / 일드프랑스 – 즉시 원격, 2026년 12월 8일부터 하이브리드.",
+    "description": "프리랜서 시니어 풀스택 개발자 & 테크 리드, 7년 경력: React, Next.js(App Router, Server Components), TypeScript, NestJS, PostgreSQL, CI/CD, AI(LLM, RAG, 에이전트, MCP). 파리 / 일드프랑스 – 화상 미팅 즉시 가능, 2026년 12월 15일부터 상주 또는 하이브리드 미션 가능.",
     "ogAlt": "HBLABSTUDIO — Benoît Havet, 시니어 풀스택 개발자 & 테크 리드"
   },
   "Footer": {
@@ -207,18 +207,18 @@
     }
   },
   "Availability": {
-    "banner": "🟢 프리랜서 프로젝트 / 개발 인력 지원 즉시 가능 (React / Node).",
+    "banner": "🟢 화상 미팅 즉시 가능 · 2026년 12월 15일부터 상주 또는 하이브리드 미션 가능 (React / Node).",
     "bannerCta": "연락하기",
     "bannerBook": "미팅 예약",
-    "status": "즉시 가능",
+    "status": "화상 미팅 즉시 · 2026년 12월 15일부터 미션",
     "title": "가용성 & 역할",
-    "text": "풀 리모트로 즉시 참여할 수 있으며, 2026년 12월 8일부터는 파리 / 일드프랑스에서 하이브리드 근무도 가능합니다. 시니어 풀스택 개발자, 리드 개발자 또는 테크 리드(React / Next.js / NestJS) 미션, 에이전시 외주, 스프린트 인력 지원을 맡습니다. 첫날부터 팀과 도구에 합류하고 첫 주부터 프로덕션 코드를 전달합니다.",
+    "text": "화상 미팅은 즉시 가능하며, 2026년 12월 15일부터는 파리 / 일드프랑스에서 상주 또는 하이브리드 미션에 완전히 참여할 수 있습니다. 시니어 풀스택 개발자, 리드 개발자 또는 테크 리드(React / Next.js / NestJS) 미션, 에이전시 외주, 스프린트 인력 지원을 맡습니다. 첫날부터 팀과 도구에 합류하고 첫 주부터 프로덕션 코드를 전달합니다.",
     "roles": {
       "agency": "에이전시 외주",
       "sprint": "스프린트 지원",
       "fullstack": "빠른 풀스택 개발",
       "remote": "100% 리모트",
-      "paris": "2026년 12월 8일부터 파리 하이브리드"
+      "paris": "2026년 12월 15일부터 상주 / 하이브리드"
     },
     "cta": "프로젝트 제안하기",
     "bookCta": "30분 미팅 예약하기"
