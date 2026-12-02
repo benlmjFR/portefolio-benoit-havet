@@ -8,8 +8,8 @@
   "Hero": {
     "title": "Benoît Havet",
     "subtitle": "Senior Full-Stack Developer & Tech Lead – React · Next.js · NestJS · IA",
-    "badge": "Disponible immédiatement",
-    "tagline": "Paris / IDF – Remote immédiat · Hybride dès le 8 décembre 2026",
+    "badge": "Dispo immédiatement en visio",
+    "tagline": "Paris / IDF – Échange en visio immédiat · Mission présentiel / hybride dès le 15 décembre 2026",
     "cta1": "Voir mes projets",
     "cta2": "Demander un devis",
     "studio": "Studio web HBLABSTUDIO"
@@ -181,7 +181,7 @@
   },
   "Metadata": {
     "title": "Benoît Havet – Senior Full-Stack Developer & Tech Lead React / Next.js / NestJS / IA – Paris | HBLABSTUDIO",
-    "description": "Senior Full-Stack Developer & Tech Lead freelance, 7 ans d'expérience : React, Next.js (App Router, Server Components), TypeScript, NestJS, PostgreSQL, CI/CD, IA (LLM, RAG, agents, MCP). Paris / IDF – remote immédiat, hybride dès le 8 décembre 2026.",
+    "description": "Senior Full-Stack Developer & Tech Lead freelance, 7 ans d'expérience : React, Next.js (App Router, Server Components), TypeScript, NestJS, PostgreSQL, CI/CD, IA (LLM, RAG, agents, MCP). Paris / IDF – disponible immédiatement pour un échange en visio, libre le 15 décembre 2026 pour une mission en présentiel ou hybride.",
     "ogAlt": "HBLABSTUDIO — Benoît Havet, Senior Full-Stack Developer & Tech Lead"
   },
   "Footer": {
@@ -207,18 +207,18 @@
     }
   },
   "Availability": {
-    "banner": "🟢 Disponible immédiatement pour missions freelance / renfort dev (React / Node).",
+    "banner": "🟢 Disponible immédiatement pour un échange en visio · Libre le 15 décembre 2026 pour une mission en présentiel ou hybride (React / Node).",
     "bannerCta": "Me contacter",
     "bannerBook": "Réserver un appel",
-    "status": "Disponible maintenant",
+    "status": "Visio dès maintenant · Mission dès le 15 déc. 2026",
     "title": "Disponibilité & rôle",
-    "text": "Je suis disponible immédiatement en full remote, et en hybride sur Paris / Île-de-France à partir du 8 décembre 2026, pour des missions de Senior Full-Stack Developer, Lead Developer ou Tech Lead (React / Next.js / NestJS), de la sous-traitance d'agence ou du renfort de sprint. Je m'intègre à votre équipe et à vos outils dès le premier jour et je livre du code en production dès la première semaine.",
+    "text": "Je suis disponible immédiatement pour un échange en visio, et complètement libre à partir du 15 décembre 2026 pour une mission en présentiel ou en hybride (Paris / Île-de-France), pour des missions de Senior Full-Stack Developer, Lead Developer ou Tech Lead (React / Next.js / NestJS), de la sous-traitance d'agence ou du renfort de sprint. Je m'intègre à votre équipe et à vos outils dès le premier jour et je livre du code en production dès la première semaine.",
     "roles": {
       "agency": "Sous-traitance agence",
       "sprint": "Renfort de sprint",
       "fullstack": "Dev fullstack rapide",
       "remote": "100 % remote",
-      "paris": "Paris hybride dès le 8 déc. 2026"
+      "paris": "Présentiel / hybride dès le 15 déc. 2026"
     },
     "cta": "Proposer une mission",
     "bookCta": "Réserver un appel de 30 min"

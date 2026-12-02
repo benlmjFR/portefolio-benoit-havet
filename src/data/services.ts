@@ -170,10 +170,10 @@ export const services: Service[] = [
     slug: "mission-freelance-developpeur-fullstack",
     metaTitle: "Développeur fullstack React / Node.js — mission freelance",
     metaDescription:
-      "Recruteurs, ESN, chasseurs de têtes : développeur fullstack React, Next.js, Node.js, SQL et IA disponible pour missions freelance. CV, TJM et disponibilités sur demande.",
+      "Recruteurs, ESN, chasseurs de têtes : développeur fullstack React, Next.js, Node.js, SQL et IA disponible immédiatement pour un échange en visio, libre le 15 décembre 2026 pour une mission en présentiel ou hybride. CV et TJM sur demande.",
     h1: "Développeur fullstack React / Next.js / Node.js disponible en mission freelance",
     intro:
-      "Recruteurs, ESN et chasseurs de têtes : je suis disponible pour des missions freelance fullstack, en remote, en hybride ou sur site (Paris / Île-de-France et Hauts-de-France en présentiel, et partout en France selon la mission). Habitué au remote en autonomie et à la collaboration avec des équipes internationales. Expérience en agence (Razorfish – Publicis) sur des projets grands comptes comme Nissan.",
+      "Recruteurs, ESN et chasseurs de têtes : je suis disponible immédiatement pour un échange en visio, et complètement libre à partir du 15 décembre 2026 pour une mission freelance fullstack en présentiel ou en hybride. Missions possibles en remote, en hybride ou sur site (Paris / Île-de-France et Hauts-de-France en présentiel, et partout en France selon la mission). Habitué au remote en autonomie et à la collaboration avec des équipes internationales. Expérience en agence (Razorfish – Publicis) sur des projets grands comptes comme Nissan.",
     audience: "Cabinets de recrutement, ESN, grands comptes et scale-ups.",
     deliverables: [
       "Front-end React / Next.js / TypeScript, design systems",
@@ -194,7 +194,7 @@ export const services: Service[] = [
     faq: [
       {
         q: "Comment obtenir le CV et le TJM ?",
-        a: "Le CV est téléchargeable sur la page d'accueil. Pour le TJM et les disponibilités, contactez-moi par email ou LinkedIn.",
+        a: "Le CV est téléchargeable sur la page d'accueil. Je suis disponible immédiatement pour un échange en visio et libre le 15 décembre 2026 pour démarrer une mission en présentiel ou hybride. Pour le TJM, contactez-moi par email ou LinkedIn.",
       },
     ],
   },
