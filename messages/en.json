@@ -8,8 +8,8 @@
   "Hero": {
     "title": "Benoît Havet",
     "subtitle": "Senior Full-Stack Developer & Tech Lead – React · Next.js · NestJS · AI",
-    "badge": "Available now for a video call",
-    "tagline": "Paris / Île-de-France – Video call now · On-site / hybrid contract from December 15, 2026",
+    "badge": "Available for new contracts",
+    "tagline": "Paris / Île-de-France – Open to new contracts · On-site, hybrid or remote · Quick start",
     "cta1": "See my projects",
     "cta2": "Request a quote",
     "studio": "HBLABSTUDIO web studio"
@@ -181,7 +181,7 @@
   },
   "Metadata": {
     "title": "Benoît Havet – Senior Full-Stack Developer & Tech Lead React / Next.js / NestJS / AI – Paris | HBLABSTUDIO",
-    "description": "Freelance Senior Full-Stack Developer & Tech Lead, 7 years of experience: React, Next.js (App Router, Server Components), TypeScript, NestJS, PostgreSQL, CI/CD, AI (LLM, RAG, agents, MCP). Paris / Île-de-France – available now for a video call, free from December 15, 2026 for an on-site or hybrid contract.",
+    "description": "Freelance Senior Full-Stack Developer & Tech Lead, 7 years of experience: React, Next.js (App Router, Server Components), TypeScript, NestJS, PostgreSQL, CI/CD, AI (LLM, RAG, agents, MCP). Paris / Île-de-France – available for new on-site, hybrid or remote contracts, quick start.",
     "ogAlt": "HBLABSTUDIO — Benoît Havet, Senior Full-Stack Developer & Tech Lead"
   },
   "Footer": {
@@ -207,18 +207,18 @@
     }
   },
   "Availability": {
-    "banner": "🟢 Available now for a video call · Free from December 15, 2026 for an on-site or hybrid contract (React / Node).",
+    "banner": "🟢 Open to new React / Node contracts · On-site, hybrid or remote · Quick start.",
     "bannerCta": "Contact me",
     "bannerBook": "Book a call",
-    "status": "Video call now · Contract from Dec. 15, 2026",
+    "status": "Available for new contracts",
     "title": "Availability & role",
-    "text": "I'm available immediately for a video call, and fully free from December 15, 2026 for an on-site or hybrid contract (Paris / Île-de-France), for Senior Full-Stack Developer, Lead Developer or Tech Lead contracts (React / Next.js / NestJS), agency subcontracting or sprint reinforcement. I plug into your team and tooling from day one and ship production code in the first week.",
+    "text": "I'm available for new on-site, hybrid or remote contracts (Paris / Île-de-France): Senior Full-Stack Developer, Lead Developer or Tech Lead roles (React / Next.js / NestJS), agency subcontracting or sprint reinforcement. I plug into your team and tooling from day one and ship production code in the first week.",
     "roles": {
       "agency": "Agency subcontracting",
       "sprint": "Sprint reinforcement",
       "fullstack": "Fast fullstack dev",
       "remote": "100% remote",
-      "paris": "On-site / hybrid from Dec. 15, 2026"
+      "paris": "On-site / hybrid Paris area"
     },
     "cta": "Propose a contract",
     "bookCta": "Book a 30-min call"

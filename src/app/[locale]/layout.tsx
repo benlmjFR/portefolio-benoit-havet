@@ -126,7 +126,7 @@ const jsonLd = {
       name: PERSON,
       jobTitle: "Senior Full-Stack Developer & Tech Lead – React · Next.js · NestJS · IA",
       description:
-        "Senior Full-Stack Developer & Tech Lead, 7 ans d'expérience (startup, Razorfish – Publicis, freelance HBLabstudio). Paris / IDF – disponible immédiatement pour un échange en visio, libre le 15 décembre 2026 pour une mission en présentiel ou hybride.",
+        "Senior Full-Stack Developer & Tech Lead, 7 ans d'expérience (startup, Razorfish – Publicis, freelance HBLabstudio). Paris / IDF – disponible pour de nouvelles missions en présentiel, hybride ou remote.",
       knowsAbout: [
         "Senior Full-Stack Developer", "Lead Developer", "Tech Lead",
         "React", "Next.js", "App Router", "Server Components", "TypeScript",
