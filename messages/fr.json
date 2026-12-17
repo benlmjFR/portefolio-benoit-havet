@@ -235,5 +235,90 @@
     "submit": "Envoyer la demande",
     "hint": "Le formulaire ouvre votre messagerie. Ou écrivez directement à",
     "sent": "Votre messagerie s'est ouverte avec le message prêt à envoyer. Sinon, écrivez à"
+  },
+  "ShowcaseOffer": {
+    "eyebrow": "Offre commerces & artisans",
+    "title": "Des sites vitrines clé en main, rapides et autonomes",
+    "subtitle": "Conçus avec React / Next.js et un CMS Headless pour un référencement Google (SEO) optimal, de hautes performances, une accessibilité soignée et des pages légales conformes (mentions légales & politique de confidentialité).",
+    "plansLabel": "Formules",
+    "includedLabel": "Inclus",
+    "newTab": "(s'ouvre dans un nouvel onglet)",
+    "plans": [
+      {
+        "id": "essential",
+        "name": "Essentiel — Page unique (scrollable)",
+        "price": "800 € à 1 200 € TTC",
+        "priceNote": "Selon le nombre de sections et les besoins",
+        "scope": "Jusqu'à 6 sections sur une même page",
+        "example": {
+          "label": "Voir un exemple concret : Saïmé Boulangerie",
+          "href": "https://www.saimeboulangerie.com/"
+        },
+        "features": [
+          "Design sur mesure selon l'esprit et les photos de votre boutique",
+          "Outil de gestion de contenu (CMS Headless) + accompagnement à la prise en main à la livraison",
+          "Optimisation SEO (Google), performances & accessibilité",
+          "Pages légales & politique de confidentialité",
+          "Création du nom de domaine & déploiement en production",
+          "2 sessions de retouches incluses après livraison finale"
+        ]
+      },
+      {
+        "id": "merchant",
+        "name": "Commerçant — Multipage",
+        "badge": "Le plus complet",
+        "price": "1 600 € TTC",
+        "scope": "Jusqu'à 6 sous-pages",
+        "features": [
+          "Tout ce qui est inclus dans la formule Essentiel",
+          "Navigation complète (Accueil, Produits, Histoire, Horaires/Accès, Contact, etc.)",
+          "Déploiement clé en main, nom de domaine & accompagnement CMS inclus",
+          "2 sessions de retouches incluses après livraison finale"
+        ]
+      }
+    ],
+    "extrasTitle": "Options & maintenance",
+    "clickCollect": {
+      "title": "Option Click & Collect",
+      "price": "+ 500 € TTC",
+      "text": "Ajout d'un lien vers une application configurable de redirection pour le Click & Collect, incluant l'accompagnement à la prise en main de l'outil."
+    },
+    "hosting": {
+      "title": "Hébergement & maintenance (au choix)",
+      "options": [
+        {
+          "name": "Forfait Sérénité",
+          "price": "150 € / an",
+          "text": "Maintien technique, renouvellement du nom de domaine et jusqu'à 3 mises à jour de contenu par an si besoin."
+        },
+        {
+          "name": "Sans forfait annuel",
+          "price": "0 € / an",
+          "text": "Hébergement et abonnement du nom de domaine directement à la charge du client."
+        }
+      ]
+    },
+    "stepsTitle": "La démarche en 4 étapes",
+    "steps": [
+      {
+        "title": "Premier aperçu & devis",
+        "text": "Proposition visuelle de base et devis adaptés à vos souhaits, vos photos et l'esprit de votre boutique."
+      },
+      {
+        "title": "Validation",
+        "text": "Signature du devis et validation de la maquette."
+      },
+      {
+        "title": "Réalisation & mise en ligne (2 à 3 semaines)",
+        "text": "Développement clé en main, accompagnement à la prise en main du CMS et règlement des 40 % à la livraison."
+      },
+      {
+        "title": "Retouches incluses",
+        "text": "2 sessions de retouches après la livraison finale."
+      }
+    ],
+    "ctaLabel": "Parlons de votre projet",
+    "cta": "Demander un premier aperçu gratuit",
+    "phoneLabel": "Appeler le 07 86 76 59 11"
   }
 }
