@@ -106,6 +106,21 @@ export const payload = {
       hoverLink:
         "https://argile-coffee-git-main-bens-projects-cb9828d1.vercel.app/en/story?x-vercel-protection-bypass=AVbZGfFv99TT8UNYrMwQPOwM0GnEhYi2&x-vercel-set-bypass-cookie=true",
     },
+    {
+      showDisclaimer: false,
+      marginTop: "10vw",
+      mediaWidth: "35vw",
+      mediaheight: "48vh",
+      imageUrlPortrait:
+        "https://api.microlink.io/?url=https://www.bleble.fr&screenshot=true&meta=false&embed=screenshot.url",
+      imageUrlLandscape:
+        "https://api.microlink.io/?url=https://www.bleble.fr&screenshot=true&meta=false&embed=screenshot.url",
+      slug: "Bléblé Boulangerie",
+      title: "Bléblé Boulangerie",
+      description: "Site vitrine pour une boulangerie parisienne (Paris 13e), DA contemporaine conçue from scratch.",
+      stack: ["Next.js", "Storyblok", "SCSS"],
+      hoverLink: "https://www.bleble.fr",
+    },
   ] as CardType[],
 };
 
